@@ -21,7 +21,7 @@ javac -version
 
 ## Run the prebuilt JAR
 
-Download [patch-attribution-review.jar](https://github.com/polarvapourer/Patch-Attribution-Review/releases/download/v1.0.0/Patch-Attribution-Review.jar) from the [latest GitHub release](https://github.com/polarvapourer/Patch-Attribution-Review/releases/latest). Java 25 is required.
+Download [Patch-Attribution-Review.jar](https://github.com/polarvapourer/Patch-Attribution-Review/releases/download/v1.0.0/Patch-Attribution-Review.jar) from the [latest GitHub release](https://github.com/polarvapourer/Patch-Attribution-Review/releases/latest). Java 25 is required.
 
 ```powershell
 java -jar patch-attribution-review.jar
