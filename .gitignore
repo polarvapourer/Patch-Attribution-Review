@@ -7,4 +7,4 @@ target/
 .DS_Store
 Thumbs.db
 .env
-patch-attribution-review.jar
+Patch-Attribution-Review.jar
